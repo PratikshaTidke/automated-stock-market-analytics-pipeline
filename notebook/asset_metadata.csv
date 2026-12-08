@@ -1,0 +1,64 @@
+asset_id,ticker,asset_name,asset_type,sector
+1,ADANIENT.NS,Adani Enterprises Ltd.,Stock,Metals & Mining
+2,ADANIPORTS.NS,Adani Ports and Special Economic Zone Ltd.,Stock,Services
+3,APOLLOHOSP.NS,Apollo Hospitals Enterprise Ltd.,Stock,Healthcare
+4,ASIANPAINT.NS,Asian Paints Ltd.,Stock,Consumer Durables
+5,AXISBANK.NS,Axis Bank Ltd.,Stock,Financial Services
+6,BAJAJ-AUTO.NS,Bajaj Auto Ltd.,Stock,Automobile and Auto Components
+7,BAJFINANCE.NS,Bajaj Finance Ltd.,Stock,Financial Services
+8,BAJAJFINSV.NS,Bajaj Finserv Ltd.,Stock,Financial Services
+9,BEL.NS,Bharat Electronics Ltd.,Stock,Capital Goods
+10,BHARTIARTL.NS,Bharti Airtel Ltd.,Stock,Telecommunication
+11,CIPLA.NS,Cipla Ltd.,Stock,Healthcare
+12,COALINDIA.NS,Coal India Ltd.,Stock,Oil Gas & Consumable Fuels
+13,DRREDDY.NS,Dr. Reddy's Laboratories Ltd.,Stock,Healthcare
+14,EICHERMOT.NS,Eicher Motors Ltd.,Stock,Automobile and Auto Components
+15,ETERNAL.NS,Eternal Ltd.,Stock,Consumer Services
+16,GRASIM.NS,Grasim Industries Ltd.,Stock,Construction Materials
+17,HCLTECH.NS,HCL Technologies Ltd.,Stock,Information Technology
+18,HDFCBANK.NS,HDFC Bank Ltd.,Stock,Financial Services
+19,HDFCLIFE.NS,HDFC Life Insurance Company Ltd.,Stock,Financial Services
+20,HINDALCO.NS,Hindalco Industries Ltd.,Stock,Metals & Mining
+21,HINDUNILVR.NS,Hindustan Unilever Ltd.,Stock,Fast Moving Consumer Goods
+22,ICICIBANK.NS,ICICI Bank Ltd.,Stock,Financial Services
+23,ITC.NS,ITC Ltd.,Stock,Fast Moving Consumer Goods
+24,INFY.NS,Infosys Ltd.,Stock,Information Technology
+25,INDIGO.NS,InterGlobe Aviation Ltd.,Stock,Services
+26,JSWSTEEL.NS,JSW Steel Ltd.,Stock,Metals & Mining
+27,JIOFIN.NS,Jio Financial Services Ltd.,Stock,Financial Services
+28,KOTAKBANK.NS,Kotak Mahindra Bank Ltd.,Stock,Financial Services
+29,LT.NS,Larsen & Toubro Ltd.,Stock,Construction
+30,M&M.NS,Mahindra & Mahindra Ltd.,Stock,Automobile and Auto Components
+31,MARUTI.NS,Maruti Suzuki India Ltd.,Stock,Automobile and Auto Components
+32,MAXHEALTH.NS,Max Healthcare Institute Ltd.,Stock,Healthcare
+33,NTPC.NS,NTPC Ltd.,Stock,Power
+34,NESTLEIND.NS,Nestle India Ltd.,Stock,Fast Moving Consumer Goods
+35,ONGC.NS,Oil & Natural Gas Corporation Ltd.,Stock,Oil Gas & Consumable Fuels
+36,POWERGRID.NS,Power Grid Corporation of India Ltd.,Stock,Power
+37,RELIANCE.NS,Reliance Industries Ltd.,Stock,Oil Gas & Consumable Fuels
+38,SBILIFE.NS,SBI Life Insurance Company Ltd.,Stock,Financial Services
+39,SHRIRAMFIN.NS,Shriram Finance Ltd.,Stock,Financial Services
+40,SBIN.NS,State Bank of India,Stock,Financial Services
+41,SUNPHARMA.NS,Sun Pharmaceutical Industries Ltd.,Stock,Healthcare
+42,TCS.NS,Tata Consultancy Services Ltd.,Stock,Information Technology
+43,TATACONSUM.NS,Tata Consumer Products Ltd.,Stock,Fast Moving Consumer Goods
+44,TMPV.NS,Tata Motors Passenger Vehicles Ltd.,Stock,Automobile and Auto Components
+45,TATASTEEL.NS,Tata Steel Ltd.,Stock,Metals & Mining
+46,TECHM.NS,Tech Mahindra Ltd.,Stock,Information Technology
+47,TITAN.NS,Titan Company Ltd.,Stock,Consumer Durables
+48,TRENT.NS,Trent Ltd.,Stock,Consumer Services
+49,ULTRACEMCO.NS,UltraTech Cement Ltd.,Stock,Construction Materials
+50,WIPRO.NS,Wipro Ltd.,Stock,Information Technology
+51,^NSEI,NIFTY 50,Index,
+52,^BSESN,BSE Sensex,Index,
+53,BTC-USD,Bitcoin,Crypto,
+54,ETH-USD,Ethereum,Crypto,
+55,SOL-USD,Solana,Crypto,
+56,BNB-USD,BNB,Crypto,
+57,GC=F,Gold,Commodity,
+58,CL=F,Crude Oil,Commodity,
+59,SI=F,Silver,Commodity,
+60,NG=F,Natural Gas,Commodity,
+61,USDINR=X,USD/INR,Currency,
+62,EURUSD=X,EUR/USD,Currency,
+63,GBPUSD=X,GBP/USD,Currency,

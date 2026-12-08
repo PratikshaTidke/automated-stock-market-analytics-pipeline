@@ -1,0 +1,35 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+credentials/
+*.json
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Airflow
+logs/
+airflow.db/
+airflow.cfg/
+
+# Data files
+*.csv
+
+# dbt
+stock_market_dbt/target/
+stock_market_dbt/logs/
+stock_market_dbt/dbt_packages/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+!notebook/asset_metadata.csv
+!stock_market_dbt/seeds/asset_metadata.csv
+Power BI/reecovery file.pbix

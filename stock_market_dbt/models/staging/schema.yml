@@ -1,0 +1,68 @@
+version: 2
+
+models:
+  - name: stg_stock_prices
+    description: >
+      Staging model containing cleaned and standardized raw market price data.
+
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns:
+            - ticker
+            - trade_date
+
+    columns:
+      - name: trade_date
+        description: "Trading date of the asset."
+        tests:
+          - not_null
+
+      - name: ticker
+        description: "Market ticker symbol of the asset."
+        tests:
+          - not_null
+
+      - name: asset_type
+        description: "Type of financial asset."
+        tests:
+          - not_null
+          - accepted_values:
+              values:
+                - Stock
+                - Index
+                - Crypto
+                - Commodity
+                - Currency
+
+      - name: open_price
+        description: "Opening price of the asset."
+        tests:
+          - not_null
+
+      - name: high_price
+        description: "Highest price of the asset during the trading period."
+        tests:
+          - not_null
+
+      - name: low_price
+        description: "Lowest price of the asset during the trading period."
+        tests:
+          - not_null
+
+      - name: close_price
+        description: "Closing price of the asset."
+        tests:
+          - not_null
+
+      - name: adj_close_price
+        description: "Adjusted closing price of the asset."
+        tests:
+          - not_null
+
+      - name: volume
+        description: "Trading volume reported for the asset."
+
+      - name: ingestion_timestamp
+        description: "Timestamp when the record was ingested into the raw layer."
+        tests:
+          - not_null
