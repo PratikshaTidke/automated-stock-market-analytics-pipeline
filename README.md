@@ -139,6 +139,8 @@ Provides a high-level overview of the collected market data.
 - Asset category distribution
 - Latest returns by asset category
 - Ticker filtering
+  
+![Market Overview](docs/images/market_overview.png)
 
 ### 2. Asset Performance
 
@@ -151,10 +153,14 @@ Focuses on individual asset performance and historical trends.
 - Trading volume
 - Return and volatility KPIs
 - Asset category, ticker, and date filters
+  
+![Asset Performance](docs/images/asset_performance.png)
 
 ### 3. Ranking & Risk
 
 Provides comparative analysis of asset performance, rankings, and risk-related metrics.
+
+![Ranking and Risk](docs/images/ranking_risk.png)
 
 ## Repository Structure
 
