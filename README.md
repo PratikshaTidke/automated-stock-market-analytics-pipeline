@@ -160,8 +160,7 @@ Focuses on individual asset performance and historical trends.
 
 Provides comparative analysis of asset performance, rankings, and risk-related metrics.
 
-![Ranking and Risk](docs/images/ranking_risk.png)
-
+![Ranking and Risk](docs/images/ranking_risks.png)
 ## Repository Structure
 
 ```text
